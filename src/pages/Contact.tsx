@@ -213,7 +213,7 @@ const Contact = () => {
                 personalized recommendations and quick order assistance.
               </p>
               <a
-                href="https://wa.me/6305496923"
+                href="https://wa.me/6305771828"
                 className="inline-flex items-center space-x-2 bg-white text-green-600 px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors"
               >
                 <MessageCircle className="w-5 h-5" />
